@@ -1,0 +1,28 @@
+# Tombstone release for the discontinued amzn-nova-forge package.
+# Built standalone with build_tombstone.sh, separately from the main package.
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "amzn-nova-forge"
+version = "2.0.0"
+description = "[DISCONTINUED] This package is no longer available. Use sagemaker>=3.19.0 instead."
+readme = "README.md"
+license = "Apache-2.0"
+authors = [
+    {name = "Amazon", email = "nova-customizersdk@amazon.com"},
+]
+classifiers = [
+    "Development Status :: 7 - Inactive",
+]
+# No requires-python and no dependencies on purpose: every Python version
+# should resolve to this release and get the error message on import.
+dependencies = []
+
+[project.urls]
+Replacement = "https://pypi.org/project/sagemaker/"
+Source = "https://github.com/aws/nova-forge-sdk"
+
+[tool.setuptools]
+packages = ["amzn_nova_forge"]
