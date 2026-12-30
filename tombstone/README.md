@@ -2,8 +2,8 @@
 
 **This package has been discontinued and contains no functionality.**
 
-All functional releases of `amzn-nova-forge` have been removed from PyPI for security
-reasons. This placeholder release only keeps the package name reserved. Importing
+All earlier releases of `amzn-nova-forge` have been removed from PyPI. This
+placeholder release only keeps the package name reserved. Importing
 `amzn_nova_forge` raises an `ImportError`.
 
 ## What to use instead

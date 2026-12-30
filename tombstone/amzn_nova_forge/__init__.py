@@ -14,7 +14,7 @@
 """amzn-nova-forge has been discontinued. This release contains no functionality."""
 
 raise ImportError(
-    "amzn-nova-forge has been discontinued and all functional releases have been "
-    "removed from PyPI for security reasons. Use the SageMaker Python SDK instead: "
+    "amzn-nova-forge has been discontinued and all earlier releases have been "
+    "removed from PyPI. Use the SageMaker Python SDK instead: "
     "pip install 'sagemaker>=3.19.0'. See https://github.com/aws/nova-forge-sdk for details."
 )
